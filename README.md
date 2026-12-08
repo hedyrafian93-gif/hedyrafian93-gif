@@ -5,19 +5,19 @@
 
 <div align="center">
 
-<img src="./hedy-banner.png" width="100%" alt="Hedy Software Developer Banner"/>
+<img src="./hedy-banner.png" width="100%" alt="Hedy Developer Banner"/>
 
 <br/>
 
-<h2>Hey there, I'm Hedy! 👋</h2>
+<h2>Hey, I'm Hedy! 👋</h2>
 
 <h3>Software Developer | Information Systems Student</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Building+Ideas+into+Reality;Learning+%7C+Building+%7C+Improving;Code.+Create.+Innovate." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=500&lines=Software+Developer;Building+Digital+Experiences;Always+Learning+%26+Growing;Code.+Create.+Innovate." />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=hedryafrian93-gif&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=hedryafrian93-gif&style=for-the-badge&color=1E40AF&label=PROFILE+VIEWS"/>
 
 </div>
 
