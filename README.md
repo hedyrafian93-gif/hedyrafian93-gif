@@ -1,115 +1,153 @@
 
-<!-- ===================================== -->
-<!--              HEADER                   -->
-<!-- ===================================== -->
+<!-- ================================================== -->
+<!--                    HEDY PROFILE                    -->
+<!--             MINIMAL KAWAII DEVELOPER               -->
+<!-- ================================================== -->
+
+<!-- ================= HEADER ================= -->
 
 <div align="center">
 
-<img
-  src="./assets/hedy-banner.png"
-  width="100%"
-  alt="Hedy Developer Banner"
-/>
+<img src="./assets/hedy-banner.png"
+     width="100%"
+     alt="Hedy Software Developer Banner"/>
 
 <br/>
 
-<h2>Hey, I'm Hedy! 👋</h2>
+<h2>Hey there, I'm Hedy! 👋</h2>
 
 <h3>Software Developer | Information Systems Student</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=500&lines=Software+Developer;Building+Digital+Experiences;Always+Learning+%26+Growing;Code.+Create.+Innovate." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=8B9FFF&center=true&vCenter=true&width=500&lines=Software+Developer;Building+Digital+Experiences;Always+Learning+%26+Growing;Code.+Create.+Innovate." />
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=hedryafrian93-gif&style=for-the-badge&color=1E40AF&label=PROFILE+VIEWS"/>
+<a href="https://github.com/hedryafrian93-gif">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=hedryafrian93-gif&style=for-the-badge&color=7186D8&label=PROFILE+VIEWS"/>
+
+<br/><br/>
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
+<!-- ================= ABOUT ME ================= -->
 
 ## 👨‍💻 About Me | Tentang Saya
 
-**EN 🇬🇧**
+**🇬🇧 English**
 
 Hi! I'm Hedy, an aspiring Software Developer and Information Systems student passionate about technology, software development, and creating digital solutions.
 
-I enjoy exploring new technologies, developing applications, and turning ideas into meaningful projects.
+I enjoy exploring new technologies, developing applications, and turning creative ideas into meaningful projects.
 
-**ID 🇮🇩**
+**🇮🇩 Indonesia**
 
 Halo! Saya Hedy, seorang calon Software Developer sekaligus mahasiswa Sistem Informasi yang memiliki ketertarikan pada teknologi, pengembangan perangkat lunak, dan pembuatan solusi digital.
 
-Saya senang mengeksplorasi teknologi baru, mengembangkan aplikasi, serta mengubah ide menjadi proyek nyata.
+Saya senang mengeksplorasi teknologi baru, mengembangkan aplikasi, serta mengubah ide kreatif menjadi proyek yang bermanfaat.
+
+### ✨ Quick Facts
 
 - 🎓 Information Systems Student
 - 💻 Software & Web Development Enthusiast
-- 🚀 Building real-world projects
-- 🌱 Always learning and improving
+- 🚀 Interested in building real-world applications
+- 🌱 Always learning and improving my skills
 - 🎯 Turning ideas into digital experiences
+- ☕ Coding, learning, and creating something new
 
 ---
+
+<!-- ================= TECH STACK ================= -->
 
 ## ⚡ Tech Stack & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,flutter,dart,mysql,firebase,git,github,vscode&perline=6" />
-</p>
+Technologies and tools I use in my development journey.
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,dart" />
+
+### Frameworks & Platforms
+
+<img src="https://skillicons.dev/icons?i=laravel,flutter,firebase" />
+
+### Database & Development Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+
+</div>
 
 ---
+
+<!-- ================= CURRENTLY EXPLORING ================= -->
 
 ## 🌱 Currently Exploring
 
-| Category | Focus |
-|---|---|
+| Category | Technologies & Focus |
+|:---|:---|
 | 💻 Frontend | HTML, CSS, JavaScript |
 | ⚙️ Backend | PHP, Laravel |
-| 📱 Mobile | Flutter, Dart |
+| 📱 Mobile Development | Flutter, Dart |
 | 🗄️ Database | MySQL, Firebase |
-| 🔧 Tools | Git, GitHub, VS Code |
+| 🔧 Development Tools | Git, GitHub, VS Code |
 
 ---
 
+<!-- ================= PROJECTS ================= -->
+
 ## 🚀 Featured Projects
 
-### 🛒 GameStore – E-Commerce Website
+A collection of projects I've worked on during my development journey.
 
-An e-commerce platform for gaming accessories.
+### 🛒 01. GameStore — E-Commerce Website
+
+An e-commerce platform for gaming accessories with customer and admin functionality.
 
 - Product and category management
 - Authentication and role management
 - Shopping cart and order management
 
-`Laravel` `PHP` `MySQL`
+`Laravel` `PHP` `MySQL` `Bootstrap`
 
-### 🎵 Vantera – Rental Booking System
+---
+
+### 🎵 02. Vantera — Rental Booking System
 
 A digital booking platform for sound system and entertainment equipment rentals.
 
 - Online rental booking
 - Product availability management
 - Digital invoices and payment records
-- Admin dashboard
+- Admin dashboard and financial reports
 
 `Web Development` `PHP` `Database`
 
-### 🏨 Azure Haven Hotel – Hotel Management
+---
 
-A web-based hotel management application.
+### 🏨 03. Azure Haven Hotel — Hotel Management
+
+A web-based hotel management application designed to organize guest and room information.
 
 - Guest data management
 - Room information management
-- Search and filtering
-- CRUD functionality
+- Search and filtering functionality
+- CRUD operations
 
 `PHP` `MySQL` `Bootstrap`
 
-### 📚 School Schedule App
+---
 
-A mobile application for managing school schedules.
+### 📚 04. School Schedule App — Mobile Application
 
-- Add and edit schedules
+A mobile application for managing school schedules and daily activities.
+
+- Add and edit class schedules
 - Daily schedule filtering
 - Firebase integration
 - Interactive mobile interface
@@ -118,72 +156,104 @@ A mobile application for managing school schedules.
 
 ---
 
+<!-- ================= GITHUB ANALYTICS ================= -->
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hedryafrian93-gif&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img height="165"
+     src="https://github-readme-stats.vercel.app/api?username=hedryafrian93-gif&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
+     alt="Hedy GitHub Stats"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hedryafrian93-gif&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="165"
+     src="https://github-readme-stats.vercel.app/api/top-langs/?username=hedryafrian93-gif&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+     alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=hedryafrian93-gif&theme=tokyonight&hide_border=true" width="75%" />
+<img width="75%"
+     src="https://streak-stats.demolab.com?user=hedryafrian93-gif&theme=tokyonight&hide_border=true"
+     alt="GitHub Streak Stats"/>
 
 </div>
 
 ---
+
+<!-- ================= CONTRIBUTION ================= -->
 
 ## 🐍 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hedryafrian93-gif/hedryafrian93-gif/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/hedryafrian93-gif/hedryafrian93-gif/output/github-contribution-grid-snake-dark.svg"
+     width="100%"
+     alt="GitHub Contribution Snake"/>
 
 </div>
 
 ---
+
+<!-- ================= DEVELOPER MINDSET ================= -->
 
 ## 🎯 Developer Mindset
 
 <div align="center">
 
-### "Code. Create. Innovate."
+### "Code. Create. Innovate." ✨
 
 *Building something meaningful, one line of code at a time.*
 
 *Terus belajar, terus berkembang, dan terus berkarya.*
 
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3500&pause=1500&color=8B9FFF&center=true&vCenter=true&width=450&lines=Keep+Learning+%F0%9F%8C%B1;Keep+Building+%F0%9F%92%BB;Keep+Growing+%E2%9C%A8" />
+
 </div>
 
 ---
 
+<!-- ================= CONTACT ================= -->
+
 ## 🤝 Let's Connect!
 
-**EN:** Always open to collaboration, new opportunities, and learning together.
+**🇬🇧 English**
 
-**ID:** Terbuka untuk kolaborasi, peluang baru, dan belajar bersama.
+Always open to collaboration, new opportunities, sharing ideas, and learning together.
+
+**🇮🇩 Indonesia**
+
+Terbuka untuk kolaborasi, peluang baru, berbagi ide, dan belajar bersama.
 
 <div align="center">
 
 <a href="https://github.com/hedryafrian93-gif">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://www.instagram.com/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 <a href="mailto:your-email@example.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:7C3AED&height=120&section=footer" width="100%"/>
+### Thanks for visiting! ☁️
+
+*Have a great day and happy coding!*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:334A83,100:8B9FFF&height=120&section=footer" width="100%"/>
 
 </div>
+
+<!-- ================================================== -->
+<!--                    END OF README                   -->
+<!-- ================================================== -->
