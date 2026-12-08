@@ -5,7 +5,11 @@
 
 <div align="center">
 
-<img src="./hedy-banner.png" width="100%" alt="Hedy Developer Banner"/>
+<img
+  src="./assets/hedy-banner.png"
+  width="100%"
+  alt="Hedy Developer Banner"
+/>
 
 <br/>
 
