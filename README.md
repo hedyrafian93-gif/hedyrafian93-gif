@@ -162,23 +162,33 @@ A mobile application for managing school schedules and daily activities.
 
 <div align="center">
 
-<img height="165"
-     src="https://github-readme-stats.vercel.app/api?username=hedryafrian93-gif&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
-     alt="Hedy GitHub Stats"/>
+<!-- GitHub Stats -->
+<img
+  width="49%"
+  src="https://github-readme-stats.vercel.app/api?username=hedryafrian93-gif&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
+  alt="GitHub Statistics"
+/>
 
-<img height="165"
-     src="https://github-readme-stats.vercel.app/api/top-langs/?username=hedryafrian93-gif&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-     alt="Most Used Languages"/>
+<!-- Most Used Languages -->
+<img
+  width="49%"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=hedryafrian93-gif&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+  alt="Most Used Languages"
+/>
 
 <br/><br/>
 
-<img width="75%"
-     src="https://streak-stats.demolab.com?user=hedryafrian93-gif&theme=tokyonight&hide_border=true"
-     alt="GitHub Streak Stats"/>
+<!-- GitHub Streak -->
+<img
+  width="75%"
+  src="https://streak-stats.demolab.com/?user=hedryafrian93-gif&theme=tokyonight&hide_border=true"
+  alt="GitHub Streak"
+/>
 
 </div>
 
 ---
+
 
 <!-- ================= CONTRIBUTION ================= -->
 
