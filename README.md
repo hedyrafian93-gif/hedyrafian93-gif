@@ -6,11 +6,12 @@
 
 <!-- ================= HEADER ================= -->
 
+
 <div align="center">
 
-<img src="./assets/hedy-banner.png.png"
+<img src="./assets/hedy-banner.png"
      width="100%"
-     alt="Hedy Software Developer Banner"/>
+     alt="Hedy Developer Banner"/>
 
 <br/>
 
@@ -18,21 +19,20 @@
 
 <h3>Software Developer | Information Systems Student</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=8B9FFF&center=true&vCenter=true&width=500&lines=Software+Developer;Building+Digital+Experiences;Always+Learning+%26+Growing;Code.+Create.+Innovate." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=8B9FFF&center=true&vCenter=true&width=450&lines=Building+Digital+Experiences;Always+Learning+%26+Growing;Code.+Create.+Innovate." />
 
 <br/><br/>
 
 <a href="https://github.com/hedryafrian93-gif">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=hedryafrian93-gif&style=for-the-badge&color=7186D8&label=PROFILE+VIEWS"/>
 
-<br/><br/>
-
 </div>
 
 ---
+
 
 <!-- ================= ABOUT ME ================= -->
 
