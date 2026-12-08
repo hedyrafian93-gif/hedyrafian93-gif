@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img src="./assets/hedy-banner.png"
+<img src="./assets/hedy-banner.png.png"
      width="100%"
      alt="Hedy Software Developer Banner"/>
 
