@@ -7,7 +7,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:7C3AED&height=220&section=header&text=HEDRY&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER&descAlignY=58&descSize=20&animation=fadeIn" width="100%" />
 
-<h1>Hey there, I'm Hedry! 👋</h1>
+<h1>Hey there, I'm Hedy! 👋</h1>
 
 <h3>Software Developer | Information Systems Student</h3>
 
