@@ -158,29 +158,26 @@ A mobile application for managing school schedules and daily activities.
 
 <!-- ================= GITHUB ANALYTICS ================= -->
 
+
+<!-- ================= GITHUB ANALYTICS ================= -->
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<!-- GitHub Statistics -->
-
 <img
   width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=hedyrafian93-gif&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
+  src="./profile/stats.svg"
   alt="Hedy GitHub Statistics"
 />
 
-<!-- Most Used Languages -->
-
 <img
   width="49%"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=hedyrafian93-gif&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+  src="./profile/top-langs.svg"
   alt="Hedy Most Used Languages"
 />
 
 <br/><br/>
-
-<!-- GitHub Streak -->
 
 <img
   width="75%"
@@ -191,6 +188,7 @@ A mobile application for managing school schedules and daily activities.
 </div>
 
 ---
+
 
 <!-- ================= CONTRIBUTION ================= -->
 
