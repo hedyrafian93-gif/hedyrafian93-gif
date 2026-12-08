@@ -6,7 +6,6 @@
 
 <!-- ================= HEADER ================= -->
 
-
 <div align="center">
 
 <img src="./assets/hedy-banner.png.png"
@@ -23,16 +22,17 @@
 
 <br/><br/>
 
-<a href="https://github.com/hedryafrian93-gif">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/hedyrafian93-gif">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=hedryafrian93-gif&style=for-the-badge&color=7186D8&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=hedyrafian93-gif&style=for-the-badge&color=7186D8&label=PROFILE+VIEWS"/>
+
+<br/>
 
 </div>
 
 ---
-
 
 <!-- ================= ABOUT ME ================= -->
 
@@ -69,15 +69,15 @@ Technologies and tools I use in my development journey.
 
 <div align="center">
 
-### Programming Languages
+### 💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=html,css,js,php,dart" />
 
-### Frameworks & Platforms
+### ⚙️ Frameworks & Platforms
 
 <img src="https://skillicons.dev/icons?i=laravel,flutter,firebase" />
 
-### Database & Development Tools
+### 🗄️ Database & Development Tools
 
 <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
 
@@ -99,7 +99,7 @@ Technologies and tools I use in my development journey.
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+<!-- ================= FEATURED PROJECTS ================= -->
 
 ## 🚀 Featured Projects
 
@@ -162,33 +162,35 @@ A mobile application for managing school schedules and daily activities.
 
 <div align="center">
 
-<!-- GitHub Stats -->
+<!-- GitHub Statistics -->
+
 <img
   width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=hedryafrian93-gif&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
-  alt="GitHub Statistics"
+  src="https://github-readme-stats.vercel.app/api?username=hedyrafian93-gif&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
+  alt="Hedy GitHub Statistics"
 />
 
 <!-- Most Used Languages -->
+
 <img
   width="49%"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=hedryafrian93-gif&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-  alt="Most Used Languages"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=hedyrafian93-gif&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+  alt="Hedy Most Used Languages"
 />
 
 <br/><br/>
 
 <!-- GitHub Streak -->
+
 <img
   width="75%"
-  src="https://streak-stats.demolab.com/?user=hedryafrian93-gif&theme=tokyonight&hide_border=true"
-  alt="GitHub Streak"
+  src="https://streak-stats.demolab.com/?user=hedyrafian93-gif&theme=tokyonight&hide_border=true"
+  alt="Hedy GitHub Streak"
 />
 
 </div>
 
 ---
-
 
 <!-- ================= CONTRIBUTION ================= -->
 
@@ -196,9 +198,11 @@ A mobile application for managing school schedules and daily activities.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hedryafrian93-gif/hedryafrian93-gif/output/github-contribution-grid-snake-dark.svg"
-     width="100%"
-     alt="GitHub Contribution Snake"/>
+<img
+  src="https://raw.githubusercontent.com/hedyrafian93-gif/hedyrafian93-gif/output/github-contribution-grid-snake-dark.svg"
+  width="100%"
+  alt="Hedy GitHub Contribution Snake"
+/>
 
 </div>
 
@@ -238,7 +242,7 @@ Terbuka untuk kolaborasi, peluang baru, berbagi ide, dan belajar bersama.
 
 <div align="center">
 
-<a href="https://github.com/hedryafrian93-gif">
+<a href="https://github.com/hedyrafian93-gif">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -260,7 +264,13 @@ Terbuka untuk kolaborasi, peluang baru, berbagi ide, dan belajar bersama.
 
 *Have a great day and happy coding!*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:334A83,100:8B9FFF&height=120&section=footer" width="100%"/>
+<br/>
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:334A83,100:8B9FFF&height=120&section=footer"
+  width="100%"
+  alt="Hedy Profile Footer"
+/>
 
 </div>
 
